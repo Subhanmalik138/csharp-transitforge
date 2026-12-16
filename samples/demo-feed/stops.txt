@@ -1,0 +1,9 @@
+stop_id,stop_name,stop_lat,stop_lon
+UNI,University,31.5200,74.3500
+LIB,Library,31.5250,74.3550
+MKT,Old Market,31.5300,74.3600
+CEN,Central Station,31.5350,74.3650
+CENX,Central Express Stop,31.5372,74.3650
+HSP,Hospital,31.5450,74.3700
+TEC,Tech Park,31.5550,74.3800
+AIR,Airport,31.5750,74.4000

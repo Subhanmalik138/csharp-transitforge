@@ -1,0 +1,4 @@
+route_id,route_short_name,route_long_name,route_type
+M1,M1,Metro Line 1,1
+X9,X9,Airport Express,3
+C4,C4,Crosstown Local,3
