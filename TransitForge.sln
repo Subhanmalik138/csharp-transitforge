@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1A6F5B51-ECBC-44F2-B5DD-35855DF71F1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitForge.Core", "src\TransitForge.Core\TransitForge.Core.csproj", "{2D060578-3108-47A5-8156-899BCC07FF6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitForge.Cli", "src\TransitForge.Cli\TransitForge.Cli.csproj", "{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D060578-3108-47A5-8156-899BCC07FF6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D060578-3108-47A5-8156-899BCC07FF6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D060578-3108-47A5-8156-899BCC07FF6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D060578-3108-47A5-8156-899BCC07FF6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2D060578-3108-47A5-8156-899BCC07FF6A} = {1A6F5B51-ECBC-44F2-B5DD-35855DF71F1C}
+		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52} = {1A6F5B51-ECBC-44F2-B5DD-35855DF71F1C}
+	EndGlobalSection
+EndGlobal
