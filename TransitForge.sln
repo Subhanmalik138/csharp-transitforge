@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitForge.Core", "src\Tr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitForge.Cli", "src\TransitForge.Cli\TransitForge.Cli.csproj", "{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0A81DFB9-0674-4025-B478-A9CFADC2257D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TransitForge.Tests", "tests\TransitForge.Tests\TransitForge.Tests.csproj", "{8D5EE872-5CE8-4DB1-BE67-77B677CA945D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,9 +30,14 @@ Global
 		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D5EE872-5CE8-4DB1-BE67-77B677CA945D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D5EE872-5CE8-4DB1-BE67-77B677CA945D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D5EE872-5CE8-4DB1-BE67-77B677CA945D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D5EE872-5CE8-4DB1-BE67-77B677CA945D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{2D060578-3108-47A5-8156-899BCC07FF6A} = {1A6F5B51-ECBC-44F2-B5DD-35855DF71F1C}
 		{CC4366C2-4F0D-4F73-BAE4-0F3F5C1A0D52} = {1A6F5B51-ECBC-44F2-B5DD-35855DF71F1C}
+		{8D5EE872-5CE8-4DB1-BE67-77B677CA945D} = {0A81DFB9-0674-4025-B478-A9CFADC2257D}
 	EndGlobalSection
 EndGlobal
